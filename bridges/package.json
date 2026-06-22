@@ -10,7 +10,7 @@
     "test": "node --test tests/on-ramp.test.mjs tests/off-ramp.test.mjs tests/limits.test.mjs"
   },
   "dependencies": {
-    "ethers": "^6.16.0"
+    "ethers": "^6.17.0"
   },
   "engines": {
     "node": ">=20"
